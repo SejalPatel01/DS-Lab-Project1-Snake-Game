@@ -38,13 +38,6 @@ A console-based implementation of the classic **Snake** game developed as part o
 
 ---
 
-## 📸 Screenshot
-
-<p align="center">
-  <img src="gameplay.png" alt="Gameplay Screenshot" width="500">
-</p>
-
----
 
 ## 📂 Project Structure
 
@@ -52,7 +45,6 @@ A console-based implementation of the classic **Snake** game developed as part o
 Snake-Game/
 │
 ├── README.md
-├── gameplay.png
 └── snake.cpp
 ```
 
