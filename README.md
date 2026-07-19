@@ -1,60 +1,116 @@
-# Snake Game in C++
+# 🐍 Console-Based Snake Game (C++)
 
-## Overview
+A console-based implementation of the classic **Snake** game developed as part of a **course project** using **C++** and the **Windows Console API**. The game features real-time movement, dynamic snake growth, collision detection, score tracking, session-based high score tracking, and smooth console rendering.
 
-This is a simple Snake game implemented in C++ using the Windows Console API. The game features a moving snake that grows as it eats food while avoiding collisions with walls and itself.
+---
 
-## Features
+## ✨ Features
 
-- Classic Snake gameplay
-- Real-time keyboard input for movement
-- Food spawning at random positions
-- Growing snake on food consumption
-- Collision detection with walls and self
-- Score tracking
-- Console-based UI with simple graphics
+- 🐍 Classic Snake gameplay
+- ⌨️ Real-time movement using **WASD** controls
+- 🍎 Random food generation
+- 📈 Dynamic snake growth after consuming food
+- 💥 Collision detection with walls and the snake's body
+- 🏆 Session-based high score tracking
+- ⚡ Smooth console rendering using cursor repositioning
+- 👀 Hidden console cursor for improved gameplay experience
 
-## Controls
+---
 
-- **W / w** - Move Up
-- **S / s** - Move Down
-- **A / a** - Move Left
-- **D / d** - Move Right
-- **X / x** - Exit the game
+## 🛠️ Technologies Used
 
-## How to Play
+- C++
+- Windows Console API (`windows.h`)
+- Standard Template Library (STL)
+- `conio.h`
 
-1. Run the compiled executable.
-2. Use the controls to navigate the snake.
-3. Eat the `*` symbol to grow and increase your score.
-4. Avoid colliding with the walls and yourself.
-5. Press `X` to exit the game.
-6. The game ends if you hit a wall or yourself, displaying your final score.
+---
 
-## Compilation and Execution
+## 🎮 Controls
 
-### Using g++ (MinGW on Windows):
+| Key | Action |
+|------|--------|
+| W | Move Up |
+| A | Move Left |
+| S | Move Down |
+| D | Move Right |
+| X | Exit Game |
 
+---
+
+## 📸 Screenshot
+
+<p align="center">
+  <img src="gameplay.png" alt="Gameplay Screenshot" width="500">
+</p>
+
+---
+
+## 📂 Project Structure
+
+```text
+Snake-Game/
+│
+├── README.md
+├── gameplay.png
+└── snake.cpp
 ```
-g++ -o snake_game snake_game.cpp -std=c++11
-snake_game.exe
+
+---
+
+## ⚙️ Requirements
+
+- Windows Operating System
+- C++ Compiler (MinGW or MSVC)
+- Windows Console (Command Prompt, PowerShell, or Windows Terminal)
+
+---
+
+## 🚀 How to Run
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/SejalPatel01/snake_game.git
 ```
 
-### Using Visual Studio:
+### 2. Move into the project directory
 
-1. Open the project in Visual Studio.
-2. Compile and run the project.
+```bash
+cd snake_game
+```
 
-## Requirements
+### 3. Compile the program
 
-- Windows OS
-- C++ Compiler (MinGW, MSVC, etc.)
-- Console-based execution
+```bash
+g++ snake.cpp -o snake.exe
+```
 
-## Notes
+### 4. Run the executable
 
-- This game uses `windows.h` for console manipulation, so it is Windows-specific.
-- `conio.h` is used for non-blocking keyboard input.
-- Uses `Sleep(100)` for controlling game speed.
+```bash
+snake.exe
+```
 
-##
+---
+
+## 🔮 Future Enhancements
+
+- ⏸️ Pause and Resume functionality
+- 🎵 Background music and sound effects
+- 🌟 Multiple difficulty levels
+- 🍎 Special food with bonus points
+- 💾 Persistent high score using file storage
+- 🎨 Enhanced console graphics and themes
+
+---
+
+## 👥 Team
+
+This project was developed collaboratively as part of a course project.
+
+| Name | Student ID |
+|------|------------|
+| Sejal Patel | 202401155 |
+| Prayag Kachhia | 202401168 |
+| Rashi Patel | 202401154 |
